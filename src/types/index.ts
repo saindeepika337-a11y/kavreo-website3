@@ -1,0 +1,9 @@
+export type Service = { id?: string; slug: string; title: string; icon: string; summary: string; intro: string; items: string[]; accent: string; image?: string | null; sort?: number; published?: boolean };
+export type Pkg = { id?: string; name: string; price: string; period: string | null; description: string | null; features: string[]; highlighted: boolean; sort?: number };
+export type Project = { id?: string; slug: string; title: string; category: string; description: string; body: string | null; cover_url: string | null; accent: string; is_demo: boolean };
+export type Post = { id?: string; slug: string; title: string; excerpt: string | null; body: string; cover_url: string | null; published_at: string | null };
+export type Testimonial = { id?: string; quote: string; name: string; company: string | null; project_type: string | null; avatar_url?: string | null; is_placeholder: boolean };
+export type Faq = { id?: string; question: string; answer: string; keywords: string | null };
+export type Settings = { whatsapp: string; email: string; instagram: string; facebook: string; linkedin: string; heroVideo: string; chatWelcome: string };
+export const LEAD_STATUSES = ["new", "contacted", "qualified", "proposal_sent", "converted", "lost"] as const;
+export type LeadStatus = (typeof LEAD_STATUSES)[number];

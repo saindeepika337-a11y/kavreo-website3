@@ -1,0 +1,37 @@
+@import "@fontsource-variable/space-grotesk";
+@import "@fontsource-variable/inter";
+@tailwind base; @tailwind components; @tailwind utilities;
+html { scroll-behavior: smooth; }
+body { @apply bg-navy text-paper font-sans antialiased; overflow-x: hidden; }
+:focus-visible { outline: 2px solid #A3E635; outline-offset: 3px; }
+::selection { background: #A3E635; color: #111827; }
+.container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+.h-display { @apply font-display font-bold tracking-tight leading-[1.02]; }
+
+/* Animated gradient mesh: sits under the hero video and stays visible if the video is absent */
+.mesh { background:
+  radial-gradient(40% 50% at 15% 20%, rgba(117,71,245,.45), transparent 70%),
+  radial-gradient(35% 45% at 85% 80%, rgba(163,230,53,.18), transparent 70%),
+  radial-gradient(30% 40% at 80% 15%, rgba(56,189,248,.18), transparent 70%);
+  background-size: 140% 140%; animation: mesh 18s ease-in-out infinite alternate; }
+
+/* Infinite ticker */
+.marquee-track { animation: marquee 38s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+
+/* Card tilt highlight + cursor spotlight */
+.tilt-glare { background: radial-gradient(circle at var(--mx,50%) var(--my,50%), rgba(255,255,255,.18), transparent 55%); opacity: 0; transition: opacity .25s; }
+.tilt:hover .tilt-glare { opacity: 1; }
+.spotlight::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; transition: opacity .3s;
+  background: radial-gradient(420px circle at var(--sx,50%) var(--sy,50%), rgba(163,230,53,.10), transparent 60%); }
+.spotlight:hover::before { opacity: 1; }
+
+/* Gradient text shimmer used on accent words */
+.shimmer-text { background: linear-gradient(90deg, #A3E635 0%, #ECFCCB 40%, #A3E635 80%); background-size: 200% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: shimmer 5s linear infinite; }
+
+@media (hover: none) { .tilt-glare { display: none; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+  .marquee-track { width: 100%; flex-wrap: wrap; justify-content: center; }
+}

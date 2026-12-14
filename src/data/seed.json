@@ -1,0 +1,330 @@
+{
+ "services": [
+  {
+   "slug": "performance-marketing",
+   "title": "Performance Marketing",
+   "icon": "target",
+   "accent": "#A3E635",
+   "sort": 1,
+   "published": true,
+   "summary": "Paid campaigns built around leads and sales, not clicks.",
+   "intro": "We plan, launch and tune paid campaigns on Google and Meta so every budget decision ties back to a business goal.",
+   "items": [
+    "Google Ads",
+    "Meta Ads",
+    "Lead Generation",
+    "Campaign Optimization",
+    "Retargeting"
+   ],
+   "image": "/images/services/performance-marketing.svg"
+  },
+  {
+   "slug": "social-media-marketing",
+   "title": "Social Media Marketing",
+   "icon": "share",
+   "accent": "#9B7BFF",
+   "sort": 2,
+   "published": true,
+   "summary": "A consistent, on-brand presence your audience wants to follow.",
+   "intro": "From strategy to posting to replying, we run your social channels so your brand stays active and recognisable.",
+   "items": [
+    "Instagram Management",
+    "Facebook Management",
+    "Content Planning",
+    "Reels and Posts",
+    "Creative Design",
+    "Community Management"
+   ],
+   "image": "/images/services/social-media-marketing.svg"
+  },
+  {
+   "slug": "influencer-marketing",
+   "title": "Influencer Marketing",
+   "icon": "megaphone",
+   "accent": "#FBBF24",
+   "sort": 3,
+   "published": true,
+   "summary": "Work with creators who fit your brand and audience.",
+   "intro": "We find suitable creators, manage collaborations and track how each campaign performs.",
+   "items": [
+    "Creator Discovery",
+    "Influencer Collaborations",
+    "Campaign Management",
+    "Performance Tracking"
+   ],
+   "image": "/images/services/influencer-marketing.svg"
+  },
+  {
+   "slug": "website-development",
+   "title": "Website Development",
+   "icon": "code",
+   "accent": "#38BDF8",
+   "sort": 4,
+   "published": true,
+   "summary": "Fast, responsive websites that turn visitors into enquiries.",
+   "intro": "We design and build websites that load quickly, look sharp on every device and guide visitors to act.",
+   "items": [
+    "Business Websites",
+    "E-commerce Websites",
+    "Landing Pages",
+    "Website Redesign",
+    "Maintenance"
+   ],
+   "image": "/images/services/website-development.svg"
+  },
+  {
+   "slug": "branding-creative-design",
+   "title": "Branding & Creative Design",
+   "icon": "pen",
+   "accent": "#F472B6",
+   "sort": 5,
+   "published": true,
+   "summary": "A visual identity that makes your business easy to remember.",
+   "intro": "We create the logos, identities and creatives that make your brand look consistent everywhere it appears.",
+   "items": [
+    "Logo Design",
+    "Brand Identity",
+    "Graphics",
+    "Marketing Creatives",
+    "Brand Guidelines"
+   ],
+   "image": "/images/services/branding-creative-design.svg"
+  }
+ ],
+ "packages": [
+  {
+   "name": "Starter",
+   "price": "From $499",
+   "period": "month",
+   "description": "For new businesses that need a reliable foundation online.",
+   "features": [
+    "One focus service (ads, social or web upkeep)",
+    "Monthly performance report",
+    "Email support within 1 business day",
+    "Quarterly strategy review"
+   ],
+   "highlighted": false,
+   "sort": 1,
+   "published": true
+  },
+  {
+   "name": "Growth",
+   "price": "From $1,200",
+   "period": "month",
+   "description": "For growing brands ready to run several channels together.",
+   "features": [
+    "Two focus services working together",
+    "Ongoing campaign optimization",
+    "Creative assets: posts, reels and ad designs",
+    "Bi-weekly check-in call",
+    "Priority support"
+   ],
+   "highlighted": true,
+   "sort": 2,
+   "published": true
+  },
+  {
+   "name": "Scale",
+   "price": "From $2,500",
+   "period": "month",
+   "description": "For established businesses that want a full digital growth team.",
+   "features": [
+    "Multi-channel growth plan",
+    "Dedicated account manager",
+    "Weekly strategy and reporting",
+    "Landing pages and conversion testing",
+    "Influencer campaign management"
+   ],
+   "highlighted": false,
+   "sort": 3,
+   "published": true
+  }
+ ],
+ "projects": [
+  {
+   "slug": "brew-and-bloom-website",
+   "title": "Brew & Bloom: neighbourhood cafe website",
+   "category": "Website Development",
+   "description": "A fast, booking-focused website with a live menu, map and one-tap table reservations.",
+   "body": "The brief: an independent cafe relied on walk-ins and a Facebook page. Customers could not find the menu, opening hours or a way to book, and phone calls kept interrupting the team.\n\nOur approach: we mapped the three things visitors want most (menu, location, booking) and built the whole site around them. The home page leads with a clear Book a table button, the menu is readable on a phone in two taps, and opening hours sit in the header.\n\nWhat we built: a responsive five-page site, Google Business Profile alignment, basic SEO for local searches and a simple way for staff to update the menu themselves.\n\nThe outcome: a site that loads quickly on mobile, answers common questions before a call is needed and turns local searches into reservations.",
+   "cover_url": "/images/projects/cafe-website.svg",
+   "accent": "#7547F5",
+   "is_demo": true,
+   "sort": 1,
+   "published": true
+  },
+  {
+   "slug": "studio-hearth-google-ads",
+   "title": "Studio Hearth: lead-generation search campaign",
+   "category": "Google Ads Campaigns",
+   "description": "A tightly structured Google Ads account focused on qualified consultation requests.",
+   "body": "The brief: an interior design studio was paying for clicks that never turned into consultations. Budget was spread across broad keywords with no tracking of what a lead was worth.\n\nOur approach: we rebuilt the account around high-intent searches, split campaigns by service and city, wrote ads that state the offer and price range clearly, and set up conversion tracking for form submissions and calls.\n\nWhat we changed: negative keyword lists to cut wasted spend, a dedicated landing page per service and weekly bid and budget adjustments based on cost per lead.\n\nThe outcome: a campaign structure where every dollar of budget can be traced to a consultation request, and where underperforming terms are removed quickly.",
+   "cover_url": "/images/projects/google-ads-campaign.svg",
+   "accent": "#A3E635",
+   "is_demo": true,
+   "sort": 2,
+   "published": true
+  },
+  {
+   "slug": "nova-footwear-meta-launch",
+   "title": "Nova Footwear: product launch ads",
+   "category": "Meta Ads Campaigns",
+   "description": "A creative test plan and audience structure for a limited-edition sneaker launch on Meta.",
+   "body": "The brief: a footwear label was launching a limited drop and needed buyers fast, with a small budget and only a few weeks of warm-up.\n\nOur approach: we split the launch into teaser, drop and retargeting phases. Each phase had its own audience, creative and call to action, so the message matched how close the buyer was to purchasing.\n\nWhat we produced: feed and story creatives, a lookalike audience from existing customers, retargeting for site visitors and a clear testing schedule that paused weak ads early.\n\nThe outcome: a repeatable launch playbook the brand can reuse for every future drop.",
+   "cover_url": "/images/projects/meta-ads-launch.svg",
+   "accent": "#F472B6",
+   "is_demo": true,
+   "sort": 3,
+   "published": true
+  },
+  {
+   "slug": "fitpulse-social-content-plan",
+   "title": "FitPulse: monthly social content plan",
+   "category": "Social Media Management",
+   "description": "A month of Reels, posts and stories planned around a boutique fitness studio's class schedule.",
+   "body": "The brief: a fitness studio posted when it remembered to, with no consistent look and little engagement from local members.\n\nOur approach: we defined four content pillars (classes, coach tips, member stories, offers), built a posting calendar and designed reusable templates so every post looked like the same brand.\n\nWhat we delivered: a monthly calendar, Reel concepts with hooks, branded post and story templates and a simple routine for replying to comments and messages.\n\nThe outcome: a steady, recognisable feed that the studio team can keep running, with clear monthly reporting on what to repeat.",
+   "cover_url": "/images/projects/social-content-plan.svg",
+   "accent": "#38BDF8",
+   "is_demo": true,
+   "sort": 4,
+   "published": true
+  },
+  {
+   "slug": "orbit-brand-identity-kit",
+   "title": "Orbit Studio: brand identity kit",
+   "category": "Branding & Creative Design",
+   "description": "Logo, colour palette, typography and social templates for a new design startup.",
+   "body": "The brief: a start-up needed to look credible before its first client meeting, with one consistent identity across web, social and print.\n\nOur approach: workshops to capture the founders' positioning, then three logo directions narrowed to one. We chose a restrained palette and two typefaces and tested everything at small sizes.\n\nWhat we delivered: logo suite, colour and type guidelines, business card, social avatar and post templates and a short brand guidelines document.\n\nThe outcome: a complete, easy-to-apply identity the team can use without a designer on call.",
+   "cover_url": "/images/projects/brand-identity-kit.svg",
+   "accent": "#FBBF24",
+   "is_demo": true,
+   "sort": 5,
+   "published": true
+  }
+ ],
+ "faqs": [
+  {
+   "question": "What services does Kavreo offer?",
+   "answer": "Performance marketing, social media marketing, influencer marketing, website development, and branding and creative design.",
+   "keywords": "services offer do provide help",
+   "sort": 1,
+   "published": true
+  },
+  {
+   "question": "How much does it cost?",
+   "answer": "Pricing depends on scope. Share your needs and budget and we will prepare a custom quote.",
+   "keywords": "price pricing cost rates budget charge fees",
+   "sort": 2,
+   "published": true
+  },
+  {
+   "question": "How long does a project take?",
+   "answer": "Timelines depend on the service and scope. We give an estimate after understanding your requirements.",
+   "keywords": "time long timeline duration delivery days weeks",
+   "sort": 3,
+   "published": true
+  },
+  {
+   "question": "Who do you work with?",
+   "answer": "Startups, small businesses, growing brands, entrepreneurs and e-commerce businesses.",
+   "keywords": "who clients startups small business ecommerce",
+   "sort": 4,
+   "published": true
+  },
+  {
+   "question": "How do I get started?",
+   "answer": "Use the Get a quote option here, fill in the contact form, or message us on WhatsApp.",
+   "keywords": "start begin started contact hire quote",
+   "sort": 5,
+   "published": true
+  },
+  {
+   "question": "Do you offer a free consultation?",
+   "answer": "Yes. Tell us about your business through the contact form and we will set up a short introductory call.",
+   "keywords": "free consultation call meeting discuss talk",
+   "sort": 6,
+   "published": true
+  },
+  {
+   "question": "Can I use only one service?",
+   "answer": "Absolutely. You can start with a single service such as Google Ads or a website and add others as you grow.",
+   "keywords": "only one single service separate start small",
+   "sort": 7,
+   "published": true
+  },
+  {
+   "question": "Will I get reports?",
+   "answer": "Yes. You receive clear reports covering what we did, the results and what we will improve next.",
+   "keywords": "report reporting results analytics numbers updates",
+   "sort": 8,
+   "published": true
+  }
+ ],
+ "testimonials": [
+  {
+   "quote": "They explained every number in plain language and cut our wasted ad spend in the first month. It finally feels like marketing is working for the business.",
+   "name": "Priya Nair",
+   "company": "Studio Hearth",
+   "project_type": "Google Ads",
+   "avatar_url": "/images/people/priya.svg",
+   "is_placeholder": true,
+   "published": true
+  },
+  {
+   "quote": "The new website is quicker, clearer and our customers actually book online now. Communication was prompt and nothing was left vague.",
+   "name": "Daniel Okafor",
+   "company": "Brew & Bloom",
+   "project_type": "Website Development",
+   "avatar_url": "/images/people/daniel.svg",
+   "is_placeholder": true,
+   "published": true
+  },
+  {
+   "quote": "Our Instagram went from random posting to a feed people recognise. The content calendar saves us hours every week.",
+   "name": "Amara Bello",
+   "company": "FitPulse Studio",
+   "project_type": "Social Media Management",
+   "avatar_url": "/images/people/amara.svg",
+   "is_placeholder": true,
+   "published": true
+  },
+  {
+   "quote": "The brand kit gave us a look we are proud to put in front of clients. Everything was delivered in neat, ready-to-use files.",
+   "name": "Marcus Reed",
+   "company": "Orbit Studio",
+   "project_type": "Branding & Design",
+   "avatar_url": "/images/people/marcus.svg",
+   "is_placeholder": true,
+   "published": true
+  }
+ ],
+ "posts": [
+  {
+   "slug": "how-to-split-your-first-ad-budget",
+   "title": "How to split your first ad budget without wasting it",
+   "excerpt": "A simple way to divide a small monthly budget between search, social and retargeting.",
+   "cover_url": "/images/blog/ad-budget-guide.svg",
+   "published": true,
+   "published_at": "2026-11-18T09:00:00Z",
+   "body": "Most small businesses either spread a small budget across too many channels or put everything into one and hope. Neither works well. A better approach is to start with intent.\n\nPut the largest share on search ads, because people searching are already looking for what you sell. Use a smaller share on social ads to introduce your brand to people who have not searched yet.\n\nKeep a small slice for retargeting. People who visited your site but did not enquire are the cheapest audience you will ever buy, and a reminder ad often brings them back.\n\nFinally, reserve a little for testing. New headlines, images and audiences should always compete against what is already working. Review results every week, pause what does not perform and move the money to what does."
+  },
+  {
+   "slug": "instagram-reels-hooks-that-keep-people-watching",
+   "title": "Instagram Reels: hooks that keep people watching",
+   "excerpt": "The first three seconds decide everything. Here is how to write them.",
+   "cover_url": "/images/blog/instagram-reels-tips.svg",
+   "published": true,
+   "published_at": "2026-11-30T09:00:00Z",
+   "body": "A Reel is won or lost in the first three seconds. If the opening does not give a reason to stay, viewers scroll on.\n\nStart with the result or the problem, not your logo. Show the finished product, ask a direct question or state a surprising fact, then explain how you got there.\n\nUse on-screen text so the video works with the sound off, keep shots short and cut anything that does not move the story forward.\n\nEnd with one clear action: follow, save, send to a friend or visit the link. Then check which hooks kept viewers longest and repeat the pattern."
+  },
+  {
+   "slug": "website-speed-checklist-for-small-businesses",
+   "title": "A website speed checklist for small businesses",
+   "excerpt": "Slow pages lose enquiries. Check these basics before spending on ads.",
+   "cover_url": "/images/blog/website-speed-checklist.svg",
+   "published": true,
+   "published_at": "2026-12-08T09:00:00Z",
+   "body": "Visitors leave slow websites quickly, and paid traffic sent to a slow page is money wasted. Speed is the cheapest improvement you can make.\n\nCompress images and use modern formats. Large uncompressed photos are the most common reason a page feels slow on mobile.\n\nRemove plug-ins and scripts you do not use, load fonts efficiently and make sure your hosting is close to your customers.\n\nTest on a real phone with a normal connection, not only on a fast office computer. Then fix the biggest problem first and test again."
+  }
+ ]
+}
